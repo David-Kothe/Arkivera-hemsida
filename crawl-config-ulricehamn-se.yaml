@@ -1,0 +1,253 @@
+collection: "ulricehamn-full-arkiv-08"
+workers: 2
+generateWACZ: true
+
+seeds:
+  - url: "https://www.ulricehamn.se/"
+    scopeType: "custom"
+    include:
+      - "^https://www\\.ulricehamn\\.se/(?!.*\\?).*$"
+      - "^https://www\\.ulricehamn\\.se/ovrigt/a-till-o\\?letter=[A-ZÅÄÖ]$"
+    depth: 20
+
+  - url: "https://www.ulricehamn.se/ovrigt/webbkarta"
+    scopeType: "custom"
+    include:
+      - "^https://www\\.ulricehamn\\.se/(?!.*\\?).*$"
+      - "^https://www\\.ulricehamn\\.se/ovrigt/a-till-o\\?letter=[A-ZÅÄÖ]$"
+    depth: 20
+
+  - url: "https://www.ulricehamn.se/ovrigt/a-till-o"
+    scopeType: "custom"
+    include:
+      - "^https://www\\.ulricehamn\\.se/(?!.*\\?).*$"
+      - "^https://www\\.ulricehamn\\.se/ovrigt/a-till-o\\?letter=[A-ZÅÄÖ]$"
+    depth: 20
+
+  - url: "https://www.ulricehamn.se/ovrigt/a-till-o?letter=A"
+    scopeType: "custom"
+    include:
+      - "^https://www\\.ulricehamn\\.se/(?!.*\\?).*$"
+      - "^https://www\\.ulricehamn\\.se/ovrigt/a-till-o\\?letter=[A-ZÅÄÖ]$"
+    depth: 20
+
+  - url: "https://www.ulricehamn.se/ovrigt/a-till-o?letter=B"
+    scopeType: "custom"
+    include:
+      - "^https://www\\.ulricehamn\\.se/(?!.*\\?).*$"
+      - "^https://www\\.ulricehamn\\.se/ovrigt/a-till-o\\?letter=[A-ZÅÄÖ]$"
+    depth: 20
+
+  - url: "https://www.ulricehamn.se/ovrigt/a-till-o?letter=C"
+    scopeType: "custom"
+    include:
+      - "^https://www\\.ulricehamn\\.se/(?!.*\\?).*$"
+      - "^https://www\\.ulricehamn\\.se/ovrigt/a-till-o\\?letter=[A-ZÅÄÖ]$"
+    depth: 20
+
+  - url: "https://www.ulricehamn.se/ovrigt/a-till-o?letter=D"
+    scopeType: "custom"
+    include:
+      - "^https://www\\.ulricehamn\\.se/(?!.*\\?).*$"
+      - "^https://www\\.ulricehamn\\.se/ovrigt/a-till-o\\?letter=[A-ZÅÄÖ]$"
+    depth: 20
+
+  - url: "https://www.ulricehamn.se/ovrigt/a-till-o?letter=E"
+    scopeType: "custom"
+    include:
+      - "^https://www\\.ulricehamn\\.se/(?!.*\\?).*$"
+      - "^https://www\\.ulricehamn\\.se/ovrigt/a-till-o\\?letter=[A-ZÅÄÖ]$"
+    depth: 20
+
+  - url: "https://www.ulricehamn.se/ovrigt/a-till-o?letter=F"
+    scopeType: "custom"
+    include:
+      - "^https://www\\.ulricehamn\\.se/(?!.*\\?).*$"
+      - "^https://www\\.ulricehamn\\.se/ovrigt/a-till-o\\?letter=[A-ZÅÄÖ]$"
+    depth: 20
+
+  - url: "https://www.ulricehamn.se/ovrigt/a-till-o?letter=G"
+    scopeType: "custom"
+    include:
+      - "^https://www\\.ulricehamn\\.se/(?!.*\\?).*$"
+      - "^https://www\\.ulricehamn\\.se/ovrigt/a-till-o\\?letter=[A-ZÅÄÖ]$"
+    depth: 20
+
+  - url: "https://www.ulricehamn.se/ovrigt/a-till-o?letter=H"
+    scopeType: "custom"
+    include:
+      - "^https://www\\.ulricehamn\\.se/(?!.*\\?).*$"
+      - "^https://www\\.ulricehamn\\.se/ovrigt/a-till-o\\?letter=[A-ZÅÄÖ]$"
+    depth: 20
+
+  - url: "https://www.ulricehamn.se/ovrigt/a-till-o?letter=I"
+    scopeType: "custom"
+    include:
+      - "^https://www\\.ulricehamn\\.se/(?!.*\\?).*$"
+      - "^https://www\\.ulricehamn\\.se/ovrigt/a-till-o\\?letter=[A-ZÅÄÖ]$"
+    depth: 20
+
+  - url: "https://www.ulricehamn.se/ovrigt/a-till-o?letter=J"
+    scopeType: "custom"
+    include:
+      - "^https://www\\.ulricehamn\\.se/(?!.*\\?).*$"
+      - "^https://www\\.ulricehamn\\.se/ovrigt/a-till-o\\?letter=[A-ZÅÄÖ]$"
+    depth: 20
+
+  - url: "https://www.ulricehamn.se/ovrigt/a-till-o?letter=K"
+    scopeType: "custom"
+    include:
+      - "^https://www\\.ulricehamn\\.se/(?!.*\\?).*$"
+      - "^https://www\\.ulricehamn\\.se/ovrigt/a-till-o\\?letter=[A-ZÅÄÖ]$"
+    depth: 20
+
+  - url: "https://www.ulricehamn.se/ovrigt/a-till-o?letter=L"
+    scopeType: "custom"
+    include:
+      - "^https://www\\.ulricehamn\\.se/(?!.*\\?).*$"
+      - "^https://www\\.ulricehamn\\.se/ovrigt/a-till-o\\?letter=[A-ZÅÄÖ]$"
+    depth: 20
+
+  - url: "https://www.ulricehamn.se/ovrigt/a-till-o?letter=M"
+    scopeType: "custom"
+    include:
+      - "^https://www\\.ulricehamn\\.se/(?!.*\\?).*$"
+      - "^https://www\\.ulricehamn\\.se/ovrigt/a-till-o\\?letter=[A-ZÅÄÖ]$"
+    depth: 20
+
+  - url: "https://www.ulricehamn.se/ovrigt/a-till-o?letter=N"
+    scopeType: "custom"
+    include:
+      - "^https://www\\.ulricehamn\\.se/(?!.*\\?).*$"
+      - "^https://www\\.ulricehamn\\.se/ovrigt/a-till-o\\?letter=[A-ZÅÄÖ]$"
+    depth: 20
+
+  - url: "https://www.ulricehamn.se/ovrigt/a-till-o?letter=O"
+    scopeType: "custom"
+    include:
+      - "^https://www\\.ulricehamn\\.se/(?!.*\\?).*$"
+      - "^https://www\\.ulricehamn\\.se/ovrigt/a-till-o\\?letter=[A-ZÅÄÖ]$"
+    depth: 20
+
+  - url: "https://www.ulricehamn.se/ovrigt/a-till-o?letter=P"
+    scopeType: "custom"
+    include:
+      - "^https://www\\.ulricehamn\\.se/(?!.*\\?).*$"
+      - "^https://www\\.ulricehamn\\.se/ovrigt/a-till-o\\?letter=[A-ZÅÄÖ]$"
+    depth: 20
+
+  - url: "https://www.ulricehamn.se/ovrigt/a-till-o?letter=Q"
+    scopeType: "custom"
+    include:
+      - "^https://www\\.ulricehamn\\.se/(?!.*\\?).*$"
+      - "^https://www\\.ulricehamn\\.se/ovrigt/a-till-o\\?letter=[A-ZÅÄÖ]$"
+    depth: 20
+
+  - url: "https://www.ulricehamn.se/ovrigt/a-till-o?letter=R"
+    scopeType: "custom"
+    include:
+      - "^https://www\\.ulricehamn\\.se/(?!.*\\?).*$"
+      - "^https://www\\.ulricehamn\\.se/ovrigt/a-till-o\\?letter=[A-ZÅÄÖ]$"
+    depth: 20
+
+  - url: "https://www.ulricehamn.se/ovrigt/a-till-o?letter=S"
+    scopeType: "custom"
+    include:
+      - "^https://www\\.ulricehamn\\.se/(?!.*\\?).*$"
+      - "^https://www\\.ulricehamn\\.se/ovrigt/a-till-o\\?letter=[A-ZÅÄÖ]$"
+    depth: 20
+
+  - url: "https://www.ulricehamn.se/ovrigt/a-till-o?letter=T"
+    scopeType: "custom"
+    include:
+      - "^https://www\\.ulricehamn\\.se/(?!.*\\?).*$"
+      - "^https://www\\.ulricehamn\\.se/ovrigt/a-till-o\\?letter=[A-ZÅÄÖ]$"
+    depth: 20
+
+  - url: "https://www.ulricehamn.se/ovrigt/a-till-o?letter=U"
+    scopeType: "custom"
+    include:
+      - "^https://www\\.ulricehamn\\.se/(?!.*\\?).*$"
+      - "^https://www\\.ulricehamn\\.se/ovrigt/a-till-o\\?letter=[A-ZÅÄÖ]$"
+    depth: 20
+
+  - url: "https://www.ulricehamn.se/ovrigt/a-till-o?letter=V"
+    scopeType: "custom"
+    include:
+      - "^https://www\\.ulricehamn\\.se/(?!.*\\?).*$"
+      - "^https://www\\.ulricehamn\\.se/ovrigt/a-till-o\\?letter=[A-ZÅÄÖ]$"
+    depth: 20
+
+  - url: "https://www.ulricehamn.se/ovrigt/a-till-o?letter=W"
+    scopeType: "custom"
+    include:
+      - "^https://www\\.ulricehamn\\.se/(?!.*\\?).*$"
+      - "^https://www\\.ulricehamn\\.se/ovrigt/a-till-o\\?letter=[A-ZÅÄÖ]$"
+    depth: 20
+
+  - url: "https://www.ulricehamn.se/ovrigt/a-till-o?letter=X"
+    scopeType: "custom"
+    include:
+      - "^https://www\\.ulricehamn\\.se/(?!.*\\?).*$"
+      - "^https://www\\.ulricehamn\\.se/ovrigt/a-till-o\\?letter=[A-ZÅÄÖ]$"
+    depth: 20
+
+  - url: "https://www.ulricehamn.se/ovrigt/a-till-o?letter=Y"
+    scopeType: "custom"
+    include:
+      - "^https://www\\.ulricehamn\\.se/(?!.*\\?).*$"
+      - "^https://www\\.ulricehamn\\.se/ovrigt/a-till-o\\?letter=[A-ZÅÄÖ]$"
+    depth: 20
+
+  - url: "https://www.ulricehamn.se/ovrigt/a-till-o?letter=Z"
+    scopeType: "custom"
+    include:
+      - "^https://www\\.ulricehamn\\.se/(?!.*\\?).*$"
+      - "^https://www\\.ulricehamn\\.se/ovrigt/a-till-o\\?letter=[A-ZÅÄÖ]$"
+    depth: 20
+
+  - url: "https://www.ulricehamn.se/ovrigt/a-till-o?letter=Å"
+    scopeType: "custom"
+    include:
+      - "^https://www\\.ulricehamn\\.se/(?!.*\\?).*$"
+      - "^https://www\\.ulricehamn\\.se/ovrigt/a-till-o\\?letter=[A-ZÅÄÖ]$"
+    depth: 20
+
+  - url: "https://www.ulricehamn.se/ovrigt/a-till-o?letter=Ä"
+    scopeType: "custom"
+    include:
+      - "^https://www\\.ulricehamn\\.se/(?!.*\\?).*$"
+      - "^https://www\\.ulricehamn\\.se/ovrigt/a-till-o\\?letter=[A-ZÅÄÖ]$"
+    depth: 20
+
+  - url: "https://www.ulricehamn.se/ovrigt/a-till-o?letter=Ö"
+    scopeType: "custom"
+    include:
+      - "^https://www\\.ulricehamn\\.se/(?!.*\\?).*$"
+      - "^https://www\\.ulricehamn\\.se/ovrigt/a-till-o\\?letter=[A-ZÅÄÖ]$"
+    depth: 20
+
+limit: 20000
+maxFileSize: 104857600
+
+exclude:
+  - "^mailto:.*"
+  - "^tel:.*"
+
+behaviors:
+  - autoplay
+  - autoscroll
+  - autofetch
+
+screenshot:
+  - view
+  - fullPage
+
+text:
+  - to-pages
+
+metadata:
+  organization: "Ulricehamns Kommun"
+  department: "Kansliet"
+  contact: "IT-utvecklare"
+  description: "Fullständig arkivering inkl. webbkarta och A-Ö."
